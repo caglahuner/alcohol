@@ -3,7 +3,7 @@ Using an EEG Alcohol Identifier and Machine Learning for Alcoholism Classificati
 
 By Cagla Huner
 
-Github: https://img.shields.io/badge/GitHub-Project-181717?logo=github 
+Github: https://github.com/caglahuner/alcohol.git
 
 Streamlit app: https://alcohol-4m9mrpeizohdnkphmqx7mu.streamlit.app/
 
