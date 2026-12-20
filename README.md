@@ -5,7 +5,8 @@ By Cagla Huner
 
 Github: https://img.shields.io/badge/GitHub-Project-181717?logo=github 
 
-Streamlit app: https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit
+Streamlit app: https://alcohol-4m9mrpeizohdnkphmqx7mu.streamlit.app/
+
 
 1. Project Overview
 
